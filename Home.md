@@ -1,1 +1,1 @@
-![](https://github.com/MichalLinek/sim-racing/blob/master/wiki/telemetry.png)
+![](https://github.com/MichalLinek/sim-racing/tree/master/wiki/telemetry.jpg)
